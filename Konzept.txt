@@ -1,0 +1,38 @@
+
+verschiedene Kategorien:
+  core
+    Apple Fitness 5min
+    Apple Fitness 10min
+  neck
+    each side neck tucks
+  back
+    reverse fly
+    lifted chest rotation
+  lower body
+    kniebeuge
+    ausfallschritte
+  chest
+    Liegestützte Variationen + Pike Pushups
+  dehnübung
+    neck stretch
+    hip stretch
+
+Gewichtung:
+  manche täglich
+  manche rotieren
+
+Algorithmus
+  für jede Übung speichern, wann sie zuletzt trainiert wurde
+  Variationen/templates:
+
+    Core 5min
+    Chest (rotierend)
+    neck/back/lower body (rotierend)
+
+    Core 10min
+    neck/back/lower body (rotierend) 
+    stretch (rotierend)
+
+View
+  obere Abschnitt: Todays exercises
+  untere Abschnitt (ausklappbar): All exercises

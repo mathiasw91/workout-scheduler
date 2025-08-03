@@ -1,0 +1,28 @@
+{
+  "core": [
+    "Apple Fitness Core 5min",
+    "Apple Fitness Core 10min"
+  ],
+  "chest": [
+    "Regular Push-ups",
+    "Diamond Push-ups",
+    "Wide Push-ups",
+    "Pike Push-ups"
+  ],
+  "neck": [
+    "each side neck tucks"
+  ],
+  "back": [
+    "Reverse fly",
+    "lifted chest rotation"
+  ],
+  "lower body": [
+    "Squats",
+    "One legged lunges"
+  ],
+  "stretching": [
+    "neck stretch",
+    "hip strech",
+    "weight on one leg stretch"
+  ]
+}
