@@ -69,7 +69,7 @@ export function calculateSchedule(exercises: Exercise[]): Exercise[] {
     return [
       earliestExercise,
       getExerciseWithEarliestDate(varietyExercises),
-      getExerciseWithEarliestDate(exercises.filter(exercise => exercise.category === 'stretch')),
+      getExerciseWithEarliestDate(exercises.filter(exercise => exercise.category === 'stretching')),
     ].filter(item => item !== undefined);
   }
 }
