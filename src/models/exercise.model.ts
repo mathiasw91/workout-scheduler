@@ -85,7 +85,7 @@ export function initNewDay(exercises: Exercise[]) {
     ...exercise,
     trainedToday: false,
     scheduledForToday: scheduledExercises.indexOf(exercise) !== -1,
-  }));
+  })).sort((a, b) => a.lastTrained.localeCompare(b.lastTrained));
   return a;
 }
 
